@@ -1,8 +1,7 @@
 ### Hi there 👋, I'm Frost.
 
-- 🔭 Currently at **MiniMax**, working on agent harness, evaluation, and coding agents (MCode / Archon).
-- 🌱 Focused on benchmark-driven harness evaluation, badcase feedback loops, and tool design for coding / browser / computer-use agents.
-- 🎓 Northeastern University (China), graduating 2026.
+- 🔭 Currently at **MiniMax**, working on agent harness, evaluation, and coding agents (MCode).
+- 🌱 Focused on benchmark, browser-use / computer-use agents, bunny, badcase feedback loops.
 - 💼 Previously interned at Sohu, Baidu, Meituan, and Tencent.
 - 📫 How to reach me: 2060307490@qq.com
 
